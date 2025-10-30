@@ -1,0 +1,590 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  display: block;
+  margin-block-start: 0;
+  margin-block-end: 0;
+  margin-inline-start: 0;
+  margin-inline-end: 0;
+  width: 100%;
+  height: 5850px;
+  font-family: "AnonymousPro";
+  color: white;
+  background-color: black;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.body-background {
+  width: 1440px;
+  height: 5370px;
+  display: block;
+  margin: 0 auto;
+  z-index: -1;
+  position: absolute;
+}
+
+strong {
+  font-weight: 700;
+}
+
+main.container {
+  width: 1440px;
+  height: 100%;
+  overflow: hidden;
+  display: block;
+  margin: 0 auto;
+  position: relative;
+}
+
+.folder {
+  position: absolute;
+  background: #000000;
+  display: flex;
+  flex-direction: column;
+}
+
+.folder-header {
+  width: 100%;
+  height: 50px;
+  background-color: #ffffff;
+  border: 4px solid #ffffff;
+  border-bottom: none;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 15px;
+}
+
+.folder-body {
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  border: 4px solid #ffffff;
+  border-top: none;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.control-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.control-element-1 {
+  width: 25px;
+  height: 4px;
+}
+
+.control-element-2 {
+  width: 22px;
+  height: 19px;
+}
+
+.control-element-3 {
+  width: 20px;
+  height: 20px;
+}
+
+.folder-ap {
+  top: 63px;
+  left: 91px;
+  width: 518px;
+  height: 349px;
+}
+
+.folder-ap .folder-body p {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 90px;
+  line-height: 80%;
+  width: min-content;
+}
+
+.folder-MarkSimonson {
+  top: 183px;
+  left: 861px;
+  width: 435px;
+  height: 339px;
+  z-index: 1;
+}
+
+.folder-MarkSimonson .folder-body {
+  position: relative;
+}
+
+.folder-MarkSimonson .folder-body img {
+  width: 242px;
+  height: 242px;
+}
+
+.folder-MarkSimonson .folder-body svg {
+  position: absolute;
+  top: 101px;
+  left: 140px;
+}
+
+.folder-locate {
+  top: 471px;
+  left: 320px;
+  width: 682px;
+  height: 210px;
+  z-index: 2;
+}
+
+.folder-locate .folder-body {
+  flex-direction: column;
+  align-items: baseline;
+  padding-left: 26px;
+  font-size: 20px;
+  line-height: 80%;
+}
+
+.folder-locate .folder-body p:nth-child(3) {
+  padding-left: 75px;
+}
+
+.folder-annonce-1 {
+  top: 768px;
+  left: 584px;
+  width: 810px;
+  height: 251px;
+  z-index: 1;
+}
+
+.folder-annonce-1 .folder-body {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 20px;
+  padding-left: 28px;
+  padding-right: 46px;
+}
+
+.folder-annonce-2 {
+  top: 923px;
+  left: -22px;
+  width: 460px;
+  height: 248px;
+  z-index: 1;
+}
+
+.folder-annonce-2 .folder-header > p {
+  margin-left: -9px;
+}
+
+.folder-annonce-2 .folder-body {
+  font-weight: 400;
+  font-size: 19.94px;
+  line-height: 20px;
+  padding-left: 41px;
+  padding-right: 20px;
+}
+
+.folder-info {
+  top: 978px;
+  left: 932px;
+  width: 532px;
+  height: 261px;
+  z-index: 2;
+}
+
+.folder-info .folder-body {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 20px;
+  padding-left: 30px;
+  padding-right: 41px;
+}
+
+.folder-beginning {
+  top: 1151px;
+  left: 224px;
+  width: 360px;
+  height: 317px;
+  z-index: 2;
+}
+
+.folder-beginning .folder-body {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 22px;
+  flex-direction: column;
+}
+
+.font-design-text {
+  position: absolute;
+  width: 219px;
+  height: 40px;
+  left: 1057px;
+  top: 1428px;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 40px;
+}
+
+.font-design-img {
+  width: 207.15px;
+  height: 178px;
+}
+
+.font-design-folder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 19px;
+}
+
+.font-design-regular {
+  position: absolute;
+  left: 1050px;
+  top: 1637px;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 20px;
+}
+
+.font-design-bold {
+  position: absolute;
+  left: 1050px;
+  top: 1965px;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 20px;
+}
+
+.font-design-italic {
+  position: absolute;
+  left: 1050px;
+  top: 2291px;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 20px;
+}
+
+.font-design-italic-bold {
+  position: absolute;
+  left: 1050px;
+  top: 2628px;
+  font-style: italic;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 20px;
+}
+
+.folder-anonymous {
+  left: -905px;
+  top: 1587px;
+  width: 1760px;
+  height: 1219px;
+}
+
+.folder-anonymous .folder-body {
+  align-items: start;
+}
+
+.folder-glyphs {
+  width: 1181px;
+  height: 761px;
+  left: 129px;
+  top: 2950px;
+}
+
+.folder-glyphs .folder-body {
+  padding-left: 31px;
+  padding-right: 30px;
+}
+
+.folder-glyphs .folder-body .glyphs-table {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.cell {
+  width: 83px;
+  height: 87px;
+  border-right: 2px solid rgba(255, 255, 255);
+  border-top: 2px solid rgba(255, 255, 255);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 45.3896px;
+  line-height: 45px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.glyph-border {
+  width: 14px;
+  height: 87px;
+  border-right: 2px solid rgba(255, 255, 255);
+}
+
+.glyph-border:nth-child(-n + 15) {
+  border-top: 2px solid rgba(255, 255, 255);
+}
+.glyph-border:nth-last-child(-n + 15) {
+  border-bottom: 2px solid rgba(255, 255, 255);
+}
+
+.cell:nth-last-child(-n + 17) {
+  border-bottom: 2px solid rgba(255, 255, 255);
+}
+
+.cell:nth-child(17n + 1) {
+  border-left: 2px solid rgba(255, 255, 255);
+}
+
+.proportions-text {
+  position: absolute;
+  width: 529px;
+  height: 60px;
+  left: 122px;
+  top: 3798px;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 20px;
+}
+
+.distinctions-text {
+  position: absolute;
+  width: 284px;
+  height: 40px;
+  left: 127px;
+  top: 3933px;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 40px;
+}
+
+.distinctions-content {
+  position: absolute;
+  width: 472px;
+  height: 405px;
+  left: 80px;
+  top: 4021px;
+}
+
+.distinctions-content > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+}
+
+.distinctions-content p {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 74.5002px;
+  line-height: 75px;
+  font-feature-settings: "salt" on, "ss01" on, "ss02" on, "zero" on;
+}
+
+.distinctions-content svg {
+  margin-bottom: 20px;
+}
+
+.folder-nisha {
+  position: absolute;
+  width: 501px;
+  height: 303px;
+  left: 876px;
+  top: 3838px;
+  z-index: 2;
+}
+
+.folder-nisha .folder-body {
+  padding-left: 28px;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 20px;
+}
+
+.folder-prog {
+  position: absolute;
+  width: 567px;
+  height: 300px;
+  left: 655px;
+  top: 4044px;
+  z-index: 1;
+}
+
+.folder-prog .folder-body {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 20px;
+  padding-left: 20px;
+  padding-right: 52px;
+  flex-direction: column;
+  align-items: start;
+}
+
+.folder-prog .folder-body p:nth-child(4),
+.folder-prog .folder-body p:nth-child(5),
+.folder-prog .folder-body p:nth-child(8) {
+  padding-left: 20px;
+}
+
+.folder-languages {
+  width: 1181px;
+  height: 630px;
+  left: -404px;
+  top: 4536px;
+}
+
+.folder-languages .folder-header > p {
+  padding-left: 347px;
+}
+
+.folder-languages .folder-body {
+  align-items: start;
+}
+
+.languages-text {
+  position: absolute;
+  width: 394px;
+  left: 856px;
+  top: 4536px;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 80%;
+  z-index: 1;
+}
+
+.languages-text p:nth-child(2) {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 110px;
+  line-height: 85%;
+  margin: 27px 0 14px 0;
+}
+
+.folder-list {
+  width: 282px;
+  height: 562px;
+  left: 1022px;
+  top: 4604px;
+  z-index: 2;
+}
+
+.folder-list .folder-body ul {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 20px;
+  list-style-type: disc;
+}
+
+.digit-text {
+  position: absolute;
+  width: 676px;
+  height: 195px;
+  left: 121px;
+  top: 5239px;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 20px;
+}
+
+.digit {
+  position: absolute;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: right;
+  font-size: 150px;
+  line-height: 150px;
+}
+
+.digit > span {
+  margin-right: 75px;
+}
+
+.digit > span:last-child {
+  margin-right: 0;
+}
+
+.digit.front {
+  width: 1174px;
+  height: 150px;
+  left: 91.07px;
+  top: 5434px;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.digit.back {
+  width: 1174px;
+  height: 150px;
+  left: 105.07px;
+  top: 5434px;
+  font-style: italic;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.profile {
+  position: absolute;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.profile > p:first-child {
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.profile > p:last-child {
+  font-weight: 400;
+}
+
+.student {
+  left: 126px;
+  top: 5725px;
+}
+
+.teacher {
+  left: 418px;
+  top: 5725px;
+}
+
+.author {
+  left: 710px;
+  top: 5725px;
+}
+
+.school {
+  position: absolute;
+  width: 150.45px;
+  height: 34px;
+  left: 1168px;
+  top: 5725px;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 21.25px;
+  line-height: 21px;
+  letter-spacing: -0.01em;
+}
